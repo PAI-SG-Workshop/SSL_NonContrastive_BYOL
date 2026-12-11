@@ -1,12 +1,12 @@
-Log file     : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/logs/train_image_centernet_ssl_byol_e200_20261109_001855.log
+Log file     : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/logs/train_image_centernet_ssl_byol_e200_20261109_001855.log
 ================================================================
  IMAGE centernet_ssl_byol_e200  |  train
 ================================================================
 Device       : cuda
 Profile      : OD-Small v1.1  seed=777  img_size=608
 Parameters   : 14,434,489
-SSL backbone : /home/minsoogo/SSL_Wave1b/runs/ssl_byol/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
-Pretrained   : /home/minsoogo/SSL_Wave1b/runs/ssl_byol/backbone_e200.pth
+SSL backbone : ~/SSL_Wave1b/runs/ssl_byol/backbone_e200.pth  (120 tensors, 11,186,112 values -> net.*; 51 tensors keep their init: deconv + heads)
+Pretrained   : ~/SSL_Wave1b/runs/ssl_byol/backbone_e200.pth
 Recipe       : controlled
 Train images : 4096
 Batches/epoch: 2048  (micro batch 2 x accum 4 = effective 8)
@@ -35,7 +35,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 01/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 01/30 | ████████████████████████ 2048/2048 100% | loss 17.674 | 22.4 it/s | left 00:00 | total left 44:16
 Epoch 01 done  loss=17.6744  time=91.6s  conf_obj=0.0740  conf_noobj=0.0368  cls_acc=2.7679
 Elapsed 0.03 h  |  ETA for remaining 29 epoch(s): 0.74 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 02/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 3.047 | 21.9 it/s | left 01:29 | total left 45:11
 IMAGE centernet_ssl_byol_e200 | epoch 02/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 3.040 | 22.1 it/s | left 01:23 | total left 44:33
@@ -60,7 +60,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 02/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 02/30 | ████████████████████████ 2048/2048 100% | loss 2.705 | 22.4 it/s | left 00:00 | total left 42:39
 Epoch 02 done  loss=2.7048  time=91.4s  conf_obj=0.1233  conf_noobj=0.0109  cls_acc=3.0573
 Elapsed 0.05 h  |  ETA for remaining 28 epoch(s): 0.71 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 03/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.475 | 21.9 it/s | left 01:28 | total left 43:35
 IMAGE centernet_ssl_byol_e200 | epoch 03/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.441 | 22.2 it/s | left 01:23 | total left 42:57
@@ -85,7 +85,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 03/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 03/30 | ████████████████████████ 2048/2048 100% | loss 2.398 | 22.4 it/s | left 00:00 | total left 41:08
 Epoch 03 done  loss=2.3976  time=91.4s  conf_obj=0.1513  conf_noobj=0.0074  cls_acc=3.0486
 Elapsed 0.08 h  |  ETA for remaining 27 epoch(s): 0.69 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 04/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.368 | 21.8 it/s | left 01:29 | total left 42:16
 IMAGE centernet_ssl_byol_e200 | epoch 04/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.344 | 22.1 it/s | left 01:23 | total left 41:38
@@ -110,7 +110,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 04/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 04/30 | ████████████████████████ 2048/2048 100% | loss 2.282 | 22.4 it/s | left 00:00 | total left 39:38
 Epoch 04 done  loss=2.2818  time=91.5s  conf_obj=0.1639  conf_noobj=0.0058  cls_acc=3.3298
 Elapsed 0.10 h  |  ETA for remaining 26 epoch(s): 0.66 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 05/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.247 | 21.8 it/s | left 01:29 | total left 40:38
 IMAGE centernet_ssl_byol_e200 | epoch 05/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.263 | 22.1 it/s | left 01:23 | total left 39:58
@@ -135,7 +135,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 05/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 05/30 | ████████████████████████ 2048/2048 100% | loss 2.236 | 22.4 it/s | left 00:00 | total left 38:07
 Epoch 05 done  loss=2.2357  time=91.5s  conf_obj=0.1677  conf_noobj=0.0049  cls_acc=3.4098
 Elapsed 0.13 h  |  ETA for remaining 25 epoch(s): 0.64 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_byol_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 68.2 it/s | left 00:06
 IMAGE centernet_ssl_byol_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 75.6 it/s | left 00:04
@@ -185,7 +185,7 @@ Z               0.0000  0.0000  0.0000  0.0000     190      16
 mean            0.0019  0.0071  0.0164  0.0321
 Inference speed incl. post-process: 161.5 img/s
 Eval curve   : epoch 5  ap50=0.0019
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_byol_e200 | epoch 06/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.141 | 21.8 it/s | left 01:29 | total left 39:02
 IMAGE centernet_ssl_byol_e200 | epoch 06/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.177 | 22.1 it/s | left 01:23 | total left 38:27
@@ -210,7 +210,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 06/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 06/30 | ████████████████████████ 2048/2048 100% | loss 2.148 | 22.3 it/s | left 00:00 | total left 36:42
 Epoch 06 done  loss=2.1484  time=91.8s  conf_obj=0.1748  conf_noobj=0.0046  cls_acc=4.7308
 Elapsed 0.16 h  |  ETA for remaining 24 epoch(s): 0.63 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 07/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 2.021 | 21.8 it/s | left 01:29 | total left 37:29
 IMAGE centernet_ssl_byol_e200 | epoch 07/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 2.013 | 22.1 it/s | left 01:23 | total left 36:58
@@ -235,7 +235,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 07/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 07/30 | ████████████████████████ 2048/2048 100% | loss 1.919 | 22.3 it/s | left 00:00 | total left 35:08
 Epoch 07 done  loss=1.9192  time=91.7s  conf_obj=0.2011  conf_noobj=0.0043  cls_acc=8.3100
 Elapsed 0.18 h  |  ETA for remaining 23 epoch(s): 0.60 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 08/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.892 | 21.9 it/s | left 01:29 | total left 35:49
 IMAGE centernet_ssl_byol_e200 | epoch 08/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.863 | 22.1 it/s | left 01:23 | total left 35:24
@@ -260,7 +260,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 08/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 08/30 | ████████████████████████ 2048/2048 100% | loss 1.824 | 22.3 it/s | left 00:00 | total left 33:37
 Epoch 08 done  loss=1.8242  time=91.7s  conf_obj=0.2173  conf_noobj=0.0040  cls_acc=9.8185
 Elapsed 0.21 h  |  ETA for remaining 22 epoch(s): 0.57 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 09/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.783 | 21.8 it/s | left 01:29 | total left 34:23
 IMAGE centernet_ssl_byol_e200 | epoch 09/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.786 | 22.1 it/s | left 01:23 | total left 33:50
@@ -285,7 +285,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 09/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 09/30 | ████████████████████████ 2048/2048 100% | loss 1.769 | 22.3 it/s | left 00:00 | total left 32:10
 Epoch 09 done  loss=1.7687  time=91.9s  conf_obj=0.2281  conf_noobj=0.0037  cls_acc=10.9439
 Elapsed 0.23 h  |  ETA for remaining 21 epoch(s): 0.55 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 10/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.741 | 21.8 it/s | left 01:29 | total left 32:47
 IMAGE centernet_ssl_byol_e200 | epoch 10/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.757 | 22.0 it/s | left 01:23 | total left 32:21
@@ -310,7 +310,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 10/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 10/30 | ████████████████████████ 2048/2048 100% | loss 1.714 | 22.3 it/s | left 00:00 | total left 30:39
 Epoch 10 done  loss=1.7143  time=92.0s  conf_obj=0.2386  conf_noobj=0.0036  cls_acc=11.6798
 Elapsed 0.26 h  |  ETA for remaining 20 epoch(s): 0.52 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_byol_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.7 it/s | left 00:05
 IMAGE centernet_ssl_byol_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.2 it/s | left 00:03
@@ -360,7 +360,7 @@ Z               0.0052  0.0103  0.0634  0.0474     190     142
 mean            0.0495  0.0657  0.0486  0.1523
 Inference speed incl. post-process: 167.2 img/s
 Eval curve   : epoch 10  ap50=0.0495
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_byol_e200 | epoch 11/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.678 | 21.8 it/s | left 01:29 | total left 31:15
 IMAGE centernet_ssl_byol_e200 | epoch 11/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.701 | 22.1 it/s | left 01:23 | total left 30:48
@@ -385,7 +385,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 11/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 11/30 | ████████████████████████ 2048/2048 100% | loss 1.646 | 22.3 it/s | left 00:00 | total left 29:03
 Epoch 11 done  loss=1.6457  time=91.8s  conf_obj=0.2497  conf_noobj=0.0034  cls_acc=14.2886
 Elapsed 0.29 h  |  ETA for remaining 19 epoch(s): 0.50 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 12/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.626 | 21.7 it/s | left 01:29 | total left 29:45
 IMAGE centernet_ssl_byol_e200 | epoch 12/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.626 | 22.0 it/s | left 01:23 | total left 29:15
@@ -410,7 +410,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 12/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 12/30 | ████████████████████████ 2048/2048 100% | loss 1.567 | 22.3 it/s | left 00:00 | total left 27:33
 Epoch 12 done  loss=1.5668  time=91.9s  conf_obj=0.2650  conf_noobj=0.0031  cls_acc=16.8864
 Elapsed 0.32 h  |  ETA for remaining 18 epoch(s): 0.47 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 13/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.524 | 21.8 it/s | left 01:29 | total left 28:06
 IMAGE centernet_ssl_byol_e200 | epoch 13/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.521 | 22.1 it/s | left 01:23 | total left 27:41
@@ -435,7 +435,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 13/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 13/30 | ████████████████████████ 2048/2048 100% | loss 1.509 | 22.3 it/s | left 00:00 | total left 26:03
 Epoch 13 done  loss=1.5093  time=92.0s  conf_obj=0.2788  conf_noobj=0.0030  cls_acc=19.5747
 Elapsed 0.34 h  |  ETA for remaining 17 epoch(s): 0.45 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 14/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.520 | 21.7 it/s | left 01:29 | total left 26:40
 IMAGE centernet_ssl_byol_e200 | epoch 14/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.497 | 22.0 it/s | left 01:24 | total left 26:13
@@ -460,7 +460,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 14/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 14/30 | ████████████████████████ 2048/2048 100% | loss 1.454 | 22.3 it/s | left 00:00 | total left 24:31
 Epoch 14 done  loss=1.4535  time=92.0s  conf_obj=0.2914  conf_noobj=0.0030  cls_acc=22.1939
 Elapsed 0.37 h  |  ETA for remaining 16 epoch(s): 0.42 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 15/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.376 | 21.8 it/s | left 01:29 | total left 24:58
 IMAGE centernet_ssl_byol_e200 | epoch 15/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.399 | 22.0 it/s | left 01:23 | total left 24:39
@@ -485,7 +485,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 15/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 15/30 | ████████████████████████ 2048/2048 100% | loss 1.405 | 22.3 it/s | left 00:00 | total left 22:56
 Epoch 15 done  loss=1.4048  time=91.8s  conf_obj=0.3038  conf_noobj=0.0030  cls_acc=25.5615
 Elapsed 0.39 h  |  ETA for remaining 15 epoch(s): 0.39 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_byol_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.2 it/s | left 00:05
 IMAGE centernet_ssl_byol_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 78.9 it/s | left 00:03
@@ -535,7 +535,7 @@ Z               0.2259  0.2225  0.1605  0.7737     190     916
 mean            0.1536  0.1704  0.1242  0.3206
 Inference speed incl. post-process: 164.7 img/s
 Eval curve   : epoch 15  ap50=0.1536
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_byol_e200 | epoch 16/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.373 | 21.7 it/s | left 01:29 | total left 23:30
 IMAGE centernet_ssl_byol_e200 | epoch 16/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.372 | 22.0 it/s | left 01:23 | total left 23:05
@@ -560,7 +560,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 16/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 16/30 | ████████████████████████ 2048/2048 100% | loss 1.351 | 22.3 it/s | left 00:00 | total left 21:27
 Epoch 16 done  loss=1.3511  time=92.0s  conf_obj=0.3182  conf_noobj=0.0031  cls_acc=28.6556
 Elapsed 0.42 h  |  ETA for remaining 14 epoch(s): 0.37 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 17/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.344 | 21.6 it/s | left 01:30 | total left 22:01
 IMAGE centernet_ssl_byol_e200 | epoch 17/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.296 | 21.9 it/s | left 01:24 | total left 21:38
@@ -585,7 +585,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 17/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 17/30 | ████████████████████████ 2048/2048 100% | loss 1.292 | 22.2 it/s | left 00:00 | total left 19:57
 Epoch 17 done  loss=1.2923  time=92.1s  conf_obj=0.3328  conf_noobj=0.0030  cls_acc=32.6336
 Elapsed 0.45 h  |  ETA for remaining 13 epoch(s): 0.34 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 18/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.284 | 21.7 it/s | left 01:29 | total left 20:21
 IMAGE centernet_ssl_byol_e200 | epoch 18/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.286 | 22.0 it/s | left 01:24 | total left 20:02
@@ -610,7 +610,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 18/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 18/30 | ████████████████████████ 2048/2048 100% | loss 1.251 | 22.2 it/s | left 00:00 | total left 18:25
 Epoch 18 done  loss=1.2510  time=92.1s  conf_obj=0.3468  conf_noobj=0.0030  cls_acc=36.4292
 Elapsed 0.47 h  |  ETA for remaining 12 epoch(s): 0.32 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 19/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.196 | 21.7 it/s | left 01:29 | total left 18:48
 IMAGE centernet_ssl_byol_e200 | epoch 19/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.187 | 22.0 it/s | left 01:24 | total left 18:29
@@ -635,7 +635,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 19/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 19/30 | ████████████████████████ 2048/2048 100% | loss 1.170 | 22.2 it/s | left 00:00 | total left 16:52
 Epoch 19 done  loss=1.1695  time=92.1s  conf_obj=0.3680  conf_noobj=0.0030  cls_acc=41.0188
 Elapsed 0.50 h  |  ETA for remaining 11 epoch(s): 0.29 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 20/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.164 | 21.7 it/s | left 01:29 | total left 17:12
 IMAGE centernet_ssl_byol_e200 | epoch 20/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.163 | 22.0 it/s | left 01:24 | total left 16:55
@@ -660,7 +660,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 20/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 20/30 | ████████████████████████ 2048/2048 100% | loss 1.133 | 22.2 it/s | left 00:00 | total left 15:21
 Epoch 20 done  loss=1.1332  time=92.2s  conf_obj=0.3811  conf_noobj=0.0030  cls_acc=44.1134
 Elapsed 0.53 h  |  ETA for remaining 10 epoch(s): 0.26 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_byol_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.9 it/s | left 00:05
 IMAGE centernet_ssl_byol_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.3 it/s | left 00:03
@@ -710,7 +710,7 @@ Z               0.3339  0.3444  0.2427  0.4842     190     379
 mean            0.3476  0.3570  0.2074  0.5124
 Inference speed incl. post-process: 167.0 img/s
 Eval curve   : epoch 20  ap50=0.3476
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_byol_e200 | epoch 21/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.081 | 21.7 it/s | left 01:29 | total left 15:40
 IMAGE centernet_ssl_byol_e200 | epoch 21/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.094 | 21.9 it/s | left 01:24 | total left 15:24
@@ -735,7 +735,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 21/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 21/30 | ████████████████████████ 2048/2048 100% | loss 1.083 | 22.2 it/s | left 00:00 | total left 13:49
 Epoch 21 done  loss=1.0831  time=92.2s  conf_obj=0.3946  conf_noobj=0.0028  cls_acc=47.4704
 Elapsed 0.56 h  |  ETA for remaining 9 epoch(s): 0.24 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 22/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.053 | 21.7 it/s | left 01:29 | total left 14:02
 IMAGE centernet_ssl_byol_e200 | epoch 22/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.059 | 22.0 it/s | left 01:23 | total left 13:48
@@ -760,7 +760,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 22/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 22/30 | ████████████████████████ 2048/2048 100% | loss 1.041 | 22.2 it/s | left 00:00 | total left 12:17
 Epoch 22 done  loss=1.0415  time=92.2s  conf_obj=0.4067  conf_noobj=0.0027  cls_acc=49.4815
 Elapsed 0.58 h  |  ETA for remaining 8 epoch(s): 0.21 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 23/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 1.063 | 21.7 it/s | left 01:29 | total left 12:29
 IMAGE centernet_ssl_byol_e200 | epoch 23/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 1.052 | 22.0 it/s | left 01:24 | total left 12:16
@@ -785,7 +785,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 23/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 23/30 | ████████████████████████ 2048/2048 100% | loss 1.029 | 22.2 it/s | left 00:00 | total left 10:44
 Epoch 23 done  loss=1.0292  time=92.1s  conf_obj=0.4132  conf_noobj=0.0025  cls_acc=50.4013
 Elapsed 0.61 h  |  ETA for remaining 7 epoch(s): 0.18 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 24/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.988 | 21.8 it/s | left 01:29 | total left 10:54
 IMAGE centernet_ssl_byol_e200 | epoch 24/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.984 | 22.0 it/s | left 01:24 | total left 10:42
@@ -810,7 +810,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 24/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 24/30 | ████████████████████████ 2048/2048 100% | loss 0.988 | 22.2 it/s | left 00:00 | total left 09:12
 Epoch 24 done  loss=0.9883  time=92.2s  conf_obj=0.4248  conf_noobj=0.0023  cls_acc=53.2738
 Elapsed 0.63 h  |  ETA for remaining 6 epoch(s): 0.16 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 25/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.924 | 21.7 it/s | left 01:29 | total left 09:21
 IMAGE centernet_ssl_byol_e200 | epoch 25/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.938 | 22.0 it/s | left 01:24 | total left 09:10
@@ -835,7 +835,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 25/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 25/30 | ████████████████████████ 2048/2048 100% | loss 0.966 | 22.2 it/s | left 00:00 | total left 07:40
 Epoch 25 done  loss=0.9656  time=92.1s  conf_obj=0.4337  conf_noobj=0.0022  cls_acc=54.6998
 Elapsed 0.66 h  |  ETA for remaining 5 epoch(s): 0.13 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (12 s)
 IMAGE centernet_ssl_byol_e200 | test inference | ████░░░░░░░░░░░░░░░░░░░░ 100/512  20% | 72.5 it/s | left 00:05
 IMAGE centernet_ssl_byol_e200 | test inference | █████████░░░░░░░░░░░░░░░ 200/512  39% | 79.0 it/s | left 00:03
@@ -885,7 +885,7 @@ Z               0.6262  0.6252  0.2214  0.8263     190     709
 mean            0.5065  0.5086  0.2402  0.6385
 Inference speed incl. post-process: 166.6 img/s
 Eval curve   : epoch 25  ap50=0.5065
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/eval_curve.json
 
 IMAGE centernet_ssl_byol_e200 | epoch 26/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.959 | 21.6 it/s | left 01:30 | total left 07:48
 IMAGE centernet_ssl_byol_e200 | epoch 26/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.951 | 21.9 it/s | left 01:24 | total left 07:38
@@ -910,7 +910,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 26/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 26/30 | ████████████████████████ 2048/2048 100% | loss 0.939 | 22.2 it/s | left 00:00 | total left 06:08
 Epoch 26 done  loss=0.9393  time=92.3s  conf_obj=0.4418  conf_noobj=0.0021  cls_acc=56.6913
 Elapsed 0.69 h  |  ETA for remaining 4 epoch(s): 0.11 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 27/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.929 | 21.6 it/s | left 01:30 | total left 06:14
 IMAGE centernet_ssl_byol_e200 | epoch 27/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.928 | 21.9 it/s | left 01:24 | total left 06:04
@@ -935,7 +935,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 27/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 27/30 | ████████████████████████ 2048/2048 100% | loss 0.922 | 22.2 it/s | left 00:00 | total left 04:36
 Epoch 27 done  loss=0.9222  time=92.3s  conf_obj=0.4492  conf_noobj=0.0020  cls_acc=57.8607
 Elapsed 0.72 h  |  ETA for remaining 3 epoch(s): 0.08 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 28/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.935 | 21.7 it/s | left 01:29 | total left 04:38
 IMAGE centernet_ssl_byol_e200 | epoch 28/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.925 | 22.0 it/s | left 01:24 | total left 04:30
@@ -960,7 +960,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 28/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 28/30 | ████████████████████████ 2048/2048 100% | loss 0.912 | 22.2 it/s | left 00:00 | total left 03:04
 Epoch 28 done  loss=0.9124  time=92.3s  conf_obj=0.4530  conf_noobj=0.0020  cls_acc=59.1290
 Elapsed 0.74 h  |  ETA for remaining 2 epoch(s): 0.05 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 29/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.875 | 21.7 it/s | left 01:29 | total left 03:04
 IMAGE centernet_ssl_byol_e200 | epoch 29/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.875 | 21.9 it/s | left 01:24 | total left 02:57
@@ -985,7 +985,7 @@ IMAGE centernet_ssl_byol_e200 | epoch 29/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 29/30 | ████████████████████████ 2048/2048 100% | loss 0.882 | 22.2 it/s | left 00:00 | total left 01:32
 Epoch 29 done  loss=0.8818  time=92.3s  conf_obj=0.4626  conf_noobj=0.0020  cls_acc=60.9042
 Elapsed 0.77 h  |  ETA for remaining 1 epoch(s): 0.03 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 IMAGE centernet_ssl_byol_e200 | epoch 30/30 | █░░░░░░░░░░░░░░░░░░░░░░░ 100/2048   5% | loss 0.866 | 21.7 it/s | left 01:29
 IMAGE centernet_ssl_byol_e200 | epoch 30/30 | ██░░░░░░░░░░░░░░░░░░░░░░ 200/2048  10% | loss 0.856 | 22.0 it/s | left 01:24
@@ -1010,12 +1010,12 @@ IMAGE centernet_ssl_byol_e200 | epoch 30/30 | ███████████�
 IMAGE centernet_ssl_byol_e200 | epoch 30/30 | ████████████████████████ 2048/2048 100% | loss 0.855 | 22.2 it/s | left 00:00
 Epoch 30 done  loss=0.8552  time=92.3s  conf_obj=0.4728  conf_noobj=0.0020  cls_acc=63.1165
 Elapsed 0.79 h  |  ETA for remaining 0 epoch(s): 0.00 h
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_last.pth
 
 Training time: 47.5 min
 Peak VRAM    : 0.98 GB
 PreciseBN    : 26 BN layers re-estimated on 1600 training images (11 s)
-Checkpoint   : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_e030.pth
+Checkpoint   : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/checkpoints/image_centernet_ssl_byol_e200_fl36_e030.pth
 ================================================================
  IMAGE centernet_ssl_byol_e200  |  test evaluation after training
 ================================================================
@@ -1066,4 +1066,4 @@ Y               0.7442  0.7272  0.1829  0.8434     198     913
 Z               0.7571  0.7136  0.3464  0.8842     190     485
 mean            0.5896  0.5831  0.2776  0.6978
 Inference speed incl. post-process: 164.6 img/s
-Saved        : /home/minsoogo/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/test_after_train_20261109_010645.json
+Saved        : ~/SSL_Wave1/code/OD_Image_1-Stage_CenterNet/runs/image_centernet_ssl_byol_e200/eval/test_after_train_20261109_010645.json
